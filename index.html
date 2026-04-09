@@ -1,0 +1,48 @@
+<html>
+<head>
+<link rel="stylesheet" href="formpendafnobel.css">
+<title> Formulir Pendaftaran </title>
+</head>
+<body>
+<div class="container">
+    <h2> Formulir Pendaftaran </h2>
+	<h2> Isi data dengan teliti, semua informasi akan digunakan untuk keperluan administrasi.</h2>
+<div class="result" id="hasil">
+Formulir telah direset. Silakan isi ulang data pendaftaran
+</div>
+<label> Nama Lengkap*:</label>
+<input type="text" id="nama" placeholder="Contoh: Siti Aisyah ">
+<label> Kelas/Tingkatan*:</label>
+<input type="text" id="kelas" placeholder="Contoh: XII MIPA 3/ 8A / 3 SD ">
+<div class="form-group">
+<label>Jenis Kelamin</label>
+<div class="box">
+<label> <input type="radio" name="kelamin" value="laki"> Laki-laki</label>
+<label> <input type="radio" name="kelamin" value="perempuan"> Perempuan</label>
+<label> <input type="radio" name="kelamin" value="lainnya"> Lainnya</label>
+</div>
+</div>
+<div class="form-group">
+<label>Ekstrakurikuler yang diminati</label>
+<div class="box">
+<label> <input type="checkbox" name="sport" value="basket"> Basket</label>
+<label> <input type="checkbox" name="sport" value="futsal"> Futsal</label>
+<label> <input type="checkbox" name="sport" value="suara"> Paduan Suara</label>
+</div>
+</div>
+<div class="form-group">
+<label>Pilih Jadwal Belajar *wajib</label>
+<div class="box">
+<label> <input type="radio" name="jadwal" value="pagi"> Pagi (07:00 - 12:00)</label>
+<label> <input type="radio" name="jadwal" value="siang"> Siang (12:30 - 17:00)</label>
+<label> <input type="radio" name="jadwal" value="sore"> Sore (17:30 - 20:30)</label>
+<label> <input type="radio" name="jadwal" value="campuran"> Campuran (fleksibel)</label>
+</div>
+</div>
+<div class="button-group">
+<button id="tampil">Daftar Sekarang</button>
+<button id="reset">Reset Formulir</button>
+</div>
+<script src="formpendafnobel.js"></script>
+</body>
+</html>
